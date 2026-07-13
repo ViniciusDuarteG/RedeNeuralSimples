@@ -1,36 +1,21 @@
-# Rede Neural Simples
+# Linha de aprendizado — neurônio linear
 
-Projeto em Python que demonstra o treinamento de um neurônio simples para aprender a relação:
+Projeto único organizado em três etapas:
 
-```text
-y = 2x
-```
+1. Uma entrada aprendendo `y = 2x`.
+2. Peso, bias e dados com ruído aprendendo `y ≈ 3x + 5`.
+3. Duas entradas com normalização.
 
-O código usa `numpy`, erro quadrático médio e descida do gradiente para ajustar peso e bias.
+Todas usam o mesmo `NeuronioLinear`, implementado apenas com NumPy. O programa
+salva checkpoints para continuar o treinamento e gera uma curva de erro após
+cada etapa, além de uma comparação geral.
 
-## Requisitos
-
-- Python 3
-- NumPy
-
-## Instalação
+## Executar
 
 ```bash
-pip install numpy
+python3 -m pip install -r requirements.txt
+python3 main.py
 ```
 
-## Como executar
-
-```bash
-python index.py
-```
-
-## O que o programa faz
-
-- Define entradas e saídas esperadas.
-- Inicializa peso e bias aleatórios.
-- Treina o neurônio por 1000 épocas.
-- Mostra o erro durante o treinamento.
-- Compara valores esperados com valores previstos.
-- Testa uma nova entrada.
+Os checkpoints são criados em `modelos/` e os gráficos em `resultado/`.
 
